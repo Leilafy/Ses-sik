@@ -1,0 +1,16 @@
+{
+  "name": "digital-ops-agent",
+  "version": "1.0.0",
+  "description": "Local Agent for JRiver Integration",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1",
+    "dotenv": "^16.4.7",
+    "node-fetch": "^3.3.2",
+    "ses-i-k": "file:..",
+    "web-push": "^3.6.7"
+  }
+}

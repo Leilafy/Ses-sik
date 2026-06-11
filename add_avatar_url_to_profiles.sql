@@ -1,0 +1,5 @@
+-- 1. PROFILES TABLOSUNA AVATAR_URL KOLONUNU EKLE
+ALTER TABLE public.profiles ADD COLUMN IF NOT EXISTS avatar_url TEXT;
+
+-- 2. ŞEMA ÖNBELLEĞİNİ YENİDEN YÜKLE
+NOTIFY pgrst, 'reload schema';
